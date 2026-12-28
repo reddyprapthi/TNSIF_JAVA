@@ -1,4 +1,4 @@
-package org.thnsif.cg.c2tc.interfacedemo;
+package org.tnsif.cg.c2tc.interfacedemo;
 
 public class HDFC implements Bank {
  double balance=2000;
